@@ -1,0 +1,5 @@
+{
+  "name": "AI Concepts Flashcards",
+  "description": "An interactive flashcard application to learn key AI concepts. Click on a card to flip it and reveal the definition. Use the navigation buttons to move between cards.",
+  "requestFramePermissions": []
+}
